@@ -1,0 +1,9 @@
+site_name: Youtop.ai Creator Analytics Guide
+site_description: A practical, decision-first field guide for interpreting YouTube analytics and AI recommendations.
+site_url: https://youtop-ai.readthedocs.io/
+repo_url: https://github.com/youtopai/youtopai.github.io
+repo_name: youtopai/youtopai.github.io
+theme:
+  name: readthedocs
+nav:
+  - Creator Analytics Guide: index.md
